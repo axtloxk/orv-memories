@@ -21,10 +21,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={vintageFont.variable}>
       <body
-        className={`font-[500]  flex flex-col items-center h-screen  ${vintageFont.className}`}
+        className={`font-[500]  flex flex-col items-center min-h-screen  ${vintageFont.className}`}
       >
         <NavbarInfintyTxt />
-        <main className="w-full h-full "> {children}</main>
+        <main className="w-full "> {children}</main>
       </body>
     </html>
   );
