@@ -38,7 +38,7 @@ const NavbarInfintyTxt = () => {
         ORV
       </Link>
 
-      <div className="relative flex items-center justify-end overflow-hidden h-6 w-full max-w-4xl ml-4 mr-15">
+      <div className="relative flex items-center  justify-end overflow-hidden h-6 w-full max-w-4xl ml-4 mr-15">
         <AnimatePresence mode="wait">
           {hasMounted && (
             <motion.p
@@ -47,7 +47,7 @@ const NavbarInfintyTxt = () => {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -6 }}
               transition={{ duration: 0.5, ease: "easeInOut" }}
-              className="text-sm md:text-sm italic text-neutral-300 truncate text-center w-full "
+              className="text-sm md:text-sm italic text-neutral-300 truncate text-center w-full  "
             >
               "{quotes[currentIndex]}"
             </motion.p>
