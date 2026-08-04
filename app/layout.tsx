@@ -23,7 +23,6 @@ export default function RootLayout({
       <body
         className={`font-[500]  flex flex-col items-center min-h-screen  ${vintageFont.className}`}
       >
-        <NavbarInfintyTxt />
         <main className="w-full "> {children}</main>
       </body>
     </html>

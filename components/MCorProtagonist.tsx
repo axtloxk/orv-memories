@@ -19,7 +19,7 @@ const MCorProtagonist = () => {
   const joonghyukRef = useRef<HTMLDivElement>(null);
   const joonghyukInView = useInView(joonghyukRef, {
     once: true,
-    amount: "some",
+    amount: "all",
   });
   const joonghyuk_insult = useTypewriter(
     "You fool.",
